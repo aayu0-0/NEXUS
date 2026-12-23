@@ -1,0 +1,15 @@
+# CubeIDE / Eclipse workspace and build output
+.metadata/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.launch
+
+# Python
+__pycache__/
