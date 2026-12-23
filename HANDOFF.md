@@ -13,9 +13,9 @@ Updated 24 Dec 2026.
 - Scenario 9 with inheritance: 13,372,002 cycles (159.19 ms), 10 of 10 runs
 
 ## To do
-- Re-run scenarios 1-7, 9 without inheritance, and 10 on the new build
-- Save the GUI screenshot as tools/gui_hardfault.png
-- Commit, push, check the README on GitHub
+- Nothing pending
+
+- All other scenarios re-run and passing
 
 ## Not tested
 - EVT_HF_BFAR and EVT_HF_BAD_SP paths (no scenario triggers them)
