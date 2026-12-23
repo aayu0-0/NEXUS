@@ -78,7 +78,7 @@ Before `EVT_HARD_FAULT`, the handler logs `EVT_HF_PC`, `EVT_HF_LR`, `EVT_HF_HFSR
 
 `python tools/nexus_decode.py capture.log -e path/to/firmware.elf`
 
-![HardFault decode in the control panel](tools/gui_hardfault.png)
+![HardFault decode in the control panel](NEXUS/Screenshots/gui_hardfault.png)
 
 ## Priority inversion: cycle timing
 
